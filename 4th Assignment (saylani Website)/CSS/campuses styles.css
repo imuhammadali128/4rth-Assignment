@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: rgb(249, 249, 249);
+}
+
+.logo{
+    height: 40px;
+    width: 80px;
+    margin-left:  230px;
+    position: absolute;
+
+}
+
+
+ header{
+       height: 70px;
+       width: 100%;
+       position: fixed;
+       background-color: white;
+
+ }
+
+
+
+header a{
+    display: inline-block;
+    float: right;
+    margin: 20px 20px;
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    color: rgb(46, 46, 46);
+    
+}
+
+#enroll-now {
+    background-color: rgb(66, 66, 255);
+    float:right;
+    margin:8px 230px 5px 15px ;
+    color: white;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+
+
+.aboutrow-1{
+    display: flex;
+    flex-direction: row;
+    background-image: linear-gradient(to right,#2A7B9B, #EDDD53 );
+}
+
+.aboutcol-1{
+    height: 200px;
+    width: 100%;
+    /* border: 1px solid black; */
+    font-size: 20px;
+    font-family: sans-serif;
+    color: white;
+    margin: 50px 0 0 250px;
+}
+
+.aboutspan-1{
+    font-size: 48px;
+    font-weight: bold;
+}
+.camp-map{
+    height: 700px;
+    width: 900px;
+    margin: 0 auto;
+}
+
+.img-mapp{
+    height: 700px;
+    width: 900px;
+    margin: 0 auto;
+    /* width: 70%; */
+
+}
+
+.camp-cities{
+    height: 500px;
+    width: 1050px;
+    /* border: 1px solid black; */
+    margin-left: 230px;
+}
+
+.img-cities{
+    height: 500px;
+    width: 1050px;
+
+}
+
+
+footer{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(31, 31, 31);
+}
+
+.row-a{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.col-ab{
+    height: 400px;
+    width: 350px;
+    /* border: 2px solid white; */
+    margin-top: 20px;
+}
+.img-both{
+    height: 80px;
+    width: 300px;
+}
+.col-a{
+    height: 300px;
+    width: 200px;
+    /* border: 2px solid white; */
+    margin-top: 80px;
+}
+
+
+.span-24{
+    color: gray;
+    font-size: 18px;
+    font-family: sans-serif;
+}
+.span-25{
+    color: white;
+    font-size: 18px;
+    font-family: sans-serif;
+    /* margin: ; */
+    font-size: 25px;
+    font-weight: bold;
+
+}
+.line{
+    height: 8px;
+    width: 100px;
+    border: 1px solid white;
+    border-radius: 8px;
+    background-image: linear-gradient(to right,blue, green );
+    /* margin-left: 50px; */
+    margin-top: 10px;
+}
+
+.span-26{
+    color: gray;
+    font-size: 18px;
+    font-family: sans-serif;
+
+}
+
+.paragraph{
+    color: gray;
+    font-size: 17px;
+    display: inline;
+    margin-left: 540px;
+    text-align: center;
+    
+}
+.span-27{
+    color: white;
+    font-weight: bold;
+    display: inline;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
